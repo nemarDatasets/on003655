@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "VerbalWorkingMemory",
-  "description": "Raw EEG recorded during a modified Sternberg verbal working memory task. Participants either simply retained letters or mentally manipulated them by alphabetization, at three memory loads of 5, 6, or 7 letters. Event markers label the baseline, encoding, delay, probe, and response periods for each task and load condition.",
-  "methods_description": "Modified Sternberg working memory paradigm with two task types (retention vs. manipulation/alphabetization) and three load levels (5, 6, 7 letters). Events.tsv files in the eeg folders code trial phases: baseline, instruction, encoding, delay, probe, and response (correct/error).",
+  "description": "Raw EEG recordings acquired during a modified Sternberg verbal working memory task. The task crossed two conditions, simple retention and mental manipulation (alphabetization) of the memorized letters, with three memory loads of 5, 6, or 7 letters. Event files annotate the trial structure: baseline, encoding, delay, probe, and response periods.",
+  "methods_description": "Participants performed a modified Sternberg task in which they memorized 5, 6, or 7 letters and either retained them or mentally alphabetized them during a delay period. They then responded to a probe. EEG was recorded throughout, and events.tsv files mark the trial phases and response accuracy.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -24,19 +24,22 @@
       "term": "EEG"
     },
     {
-      "term": "working memory"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
       "term": "Sternberg task"
-    },
-    {
-      "term": "verbal working memory"
     },
     {
       "term": "mental manipulation"
     },
     {
       "term": "memory load"
+    },
+    {
+      "term": "oscillations"
     }
   ],
   "related_identifiers": [
@@ -63,7 +66,7 @@
     {
       "identifier": "10.1111/ejn.15457",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
